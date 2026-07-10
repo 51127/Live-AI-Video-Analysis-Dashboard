@@ -76,11 +76,6 @@ Run the application
 python backend.py
 ```
 
----
-
-## 📸 Preview
-
-_Add screenshots or demo GIF here._
 
 ---
 
